@@ -9,7 +9,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f036cf86e157576704cdb200b35cf68f40bf16eb1e36d4d9aaa5f8a1de3e1642"
 
 [[package]]
-name = "routing"
+name = "cinis-http-router"
 version = "0.1.0"
 dependencies = [
  "cinis-http-core",
