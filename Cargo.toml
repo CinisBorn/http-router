@@ -2,6 +2,11 @@
 name = "cinis-http-router"
 version = "0.1.0"
 edition = "2024"
+readme = "README.md"
+repository = "https://github.com/CinisBorn/http-router"
+keywords = ["HTTP11", "HTTP", "router"]
+description = "Small HTTP/1.1 router"
+license = "MIT"
 
 [dependencies]
 cinis-http-core = "0.7.1"
